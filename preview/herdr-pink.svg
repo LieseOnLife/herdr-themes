@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 500" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+  <!-- Illustration of herdr-pink, drawn from the theme's colors; not a screenshot. -->
+  <rect width="900" height="500" rx="10" fill="#f6dbe7"/>
+
+  <!-- Sidebar (chrome) -->
+  <rect x="0" y="0" width="260" height="500" rx="10" fill="#efc9da"/>
+  <rect x="250" y="0" width="10" height="500" fill="#efc9da"/>
+  <line x1="260" y1="0" x2="260" y2="500" stroke="#d9a2ba"/>
+  <text x="18" y="30" font-size="11.5" fill="#755062">Workstreams</text>
+
+  <text x="18" y="70" font-size="20" font-weight="900" fill="#d6337a">⌄ Website</text>
+  <rect x="10" y="84" width="240" height="30" rx="7" fill="#e0a9c2"/>
+  <text x="30" y="104" font-size="13" fill="#3b2130">Checkout redesign</text>
+  <circle cx="234" cy="99" r="4" fill="#d6337a"/>
+  <text x="30" y="134" font-size="13" fill="#3b2130">Search bugs</text>
+  <circle cx="234" cy="129" r="4" fill="#3b6fd6"/>
+
+  <text x="18" y="180" font-size="20" font-weight="900" fill="#d6337a">⌄ Infra</text>
+  <text x="30" y="214" font-size="13" fill="#3b2130">Terraform upgrade</text>
+  <circle cx="234" cy="209" r="4" fill="#2e8a57"/>
+  <text x="30" y="244" font-size="13" fill="#3b2130">Log retention</text>
+  <circle cx="234" cy="239" r="4" fill="#8a6474"/>
+  <circle cx="22" cy="436" r="4" fill="#3b6fd6"/>
+  <text x="32" y="440" font-size="11" fill="#755062">working</text>
+  <text x="18" y="290" font-size="20" font-weight="900" fill="#d6337a">› Docs</text>
+
+  <circle cx="22" cy="460" r="4" fill="#d6337a"/>
+  <text x="32" y="464" font-size="11" fill="#755062">waiting on you</text>
+
+  <!-- Tab bar (chrome) -->
+  <rect x="270" y="10" width="620" height="36" rx="7" fill="#efc9da"/>
+  <rect x="278" y="16" width="150" height="24" rx="5" fill="#fdf1f6"/>
+  <text x="292" y="33" font-size="13" font-weight="600" fill="#d6337a">agent</text>
+  <rect x="278" y="38" width="150" height="2" fill="#d6337a"/>
+  <text x="452" y="33" font-size="13" fill="#755062">tests</text>
+  <text x="530" y="33" font-size="13" fill="#755062">shell</text>
+
+  <!-- Terminal (background, foreground, ANSI) -->
+  <rect x="270" y="56" width="620" height="434" rx="8" fill="#fdf1f6" stroke="#d9a2ba"/>
+  <g font-family="'JetBrains Mono', Menlo, monospace" font-size="13">
+    <text x="288" y="86" fill="#3b2130"><tspan fill="#d6337a">❯</tspan> git status</text>
+    <text x="288" y="108" fill="#3b2130">On branch <tspan fill="#1c7880">checkout-redesign</tspan></text>
+    <text x="288" y="130" fill="#2b7a4b">  modified:   src/cart.ts</text>
+    <text x="288" y="152" fill="#c4264a">  deleted:    src/legacy-cart.ts</text>
+    <text x="288" y="186" fill="#3b2130"><tspan fill="#d6337a">❯</tspan> npm test</text>
+    <text x="288" y="208" fill="#3b2130"><tspan fill="#2b7a4b">✓</tspan> cart totals <tspan fill="#7a6270">(12 ms)</tspan></text>
+    <text x="288" y="230" fill="#3b2130"><tspan fill="#2b7a4b">✓</tspan> coupon codes <tspan fill="#7a6270">(8 ms)</tspan></text>
+    <text x="288" y="252" fill="#3b2130"><tspan fill="#8f6300">!</tspan> shipping estimate <tspan fill="#8f6300">skipped</tspan></text>
+    <text x="288" y="286" fill="#2d5db0">Tests: 2 passed, 1 skipped</text>
+    <rect x="288" y="306" width="300" height="18" fill="#f5c2d8"/>
+    <text x="288" y="320" fill="#3b2130">selected text looks like this</text>
+    <text x="288" y="354" fill="#3b2130"><tspan fill="#d6337a">❯</tspan> </text>
+    <rect x="304" y="342" width="8" height="16" fill="#d6337a"/>
+  </g>
+
+  <!-- ANSI swatches -->
+  <g transform="translate(288 420)">
+    <rect x="0" y="0" width="34" height="18" fill="#3b2130"/><rect x="36" y="0" width="34" height="18" fill="#c4264a"/>
+    <rect x="72" y="0" width="34" height="18" fill="#2b7a4b"/><rect x="108" y="0" width="34" height="18" fill="#8f6300"/>
+    <rect x="144" y="0" width="34" height="18" fill="#2d5db0"/><rect x="180" y="0" width="34" height="18" fill="#b0306f"/>
+    <rect x="216" y="0" width="34" height="18" fill="#1c7880"/><rect x="252" y="0" width="34" height="18" fill="#7a6270"/>
+    <rect x="0" y="22" width="34" height="18" fill="#6a5060"/><rect x="36" y="22" width="34" height="18" fill="#dc3a5c"/>
+    <rect x="72" y="22" width="34" height="18" fill="#36925c"/><rect x="108" y="22" width="34" height="18" fill="#a87600"/>
+    <rect x="144" y="22" width="34" height="18" fill="#3e72c8"/><rect x="180" y="22" width="34" height="18" fill="#d6337a"/>
+    <rect x="216" y="22" width="34" height="18" fill="#23909a"/><rect x="252" y="22" width="34" height="18" fill="#9a8591"/>
+  </g>
+</svg>
